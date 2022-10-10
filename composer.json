@@ -71,7 +71,7 @@
             "dev-master": "1.5-dev"
         }
     },
-    "minimum-stability": "alpha",
+    "minimum-stability": "dev",
     "scripts": {
         "analyse": [
             "@composer validate --strict",
