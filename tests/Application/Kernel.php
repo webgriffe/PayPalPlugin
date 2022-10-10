@@ -45,6 +45,12 @@ final class Kernel extends BaseKernel
     {
         $contents = require $this->getProjectDir() . '/config/bundles.php';
 
+        if (BaseKernel::MAJOR_VERSION < 6) {
+            $contents = array_merge(
+                [Symfony\Bundle\SwiftmailerBundle\SwiftmailerBundle::class => ['all' => true]],
+                $contents
+            );
+        }
         if (SyliusKernel::MINOR_VERSION > 10) {
             $contents = array_merge(
                 ['Sylius\Calendar\SyliusCalendarBundle' => ['all' => true]],
