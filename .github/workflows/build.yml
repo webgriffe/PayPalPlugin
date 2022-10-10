@@ -31,6 +31,9 @@ jobs:
                     -
                         symfony: "^6.0"
                         sylius: "1.11.*"
+                    -
+                        php: "8.1"
+                        sylius: "1.11.*"
         env:
             APP_ENV: test
             DATABASE_URL: "mysql://root:root@127.0.0.1/sylius?serverVersion=${{ matrix.mysql }}"
