@@ -45,7 +45,7 @@ final class Kernel extends BaseKernel
     {
         $contents = require $this->getProjectDir() . '/config/bundles.php';
 
-        if (BaseKernel::MAJOR_VERSION < 6) {
+        if (BaseKernel::MAJOR_VERSION < 6 && SyliusKernel::MINOR_VERSION < 12>) {
             $contents = array_merge(
                 ['Symfony\Bundle\SwiftmailerBundle\SwiftmailerBundle' => ['all' => true]],
                 $contents
