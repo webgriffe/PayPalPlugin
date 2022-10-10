@@ -47,7 +47,7 @@ final class Kernel extends BaseKernel
 
         if (BaseKernel::MAJOR_VERSION < 6) {
             $contents = array_merge(
-                [Symfony\Bundle\SwiftmailerBundle\SwiftmailerBundle::class => ['all' => true]],
+                ['Symfony\Bundle\SwiftmailerBundle\SwiftmailerBundle' => ['all' => true]],
                 $contents
             );
         }
