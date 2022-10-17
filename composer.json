@@ -61,7 +61,7 @@
     "config": {
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": false,
-            "ocramius/package-versions":  false,
+            "phpstan/extension-installer": true,
             "symfony/flex": true
         }
     },
